@@ -2197,6 +2197,58 @@ html[data-nav="back"]::view-transition-new(root){ animation:tabInBack var(--dur-
   background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-full);padding:7px 12px;}
 .nb-range label span{font-size:10px;font-weight:700;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.03em;}
 .nb-range input{flex:1;min-width:0;border:none;background:none;outline:none;font-family:var(--font);font-size:12.5px;color:var(--ink);}
+/* ---------- Deudores ---------- */
+.deu-pantalla{display:flex;flex-direction:column;gap:14px;}
+.deu-pantalla .ledger-card{margin-bottom:0;}
+.deu-resumen{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;color:var(--ink-soft);font-size:13px;}
+.deu-resumen b{font-size:24px;font-weight:800;}
+.deu-sub{font-size:11.5px;color:var(--ink-soft);}
+.deu-vacio{color:var(--ink-soft);font-size:13px;line-height:1.5;margin:8px 0 0;}
+.deu-debe{color:#FF9500;}
+.deu-ok{color:#34C759;}
+.deu-cab{display:flex;align-items:center;gap:12px;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;}
+.deu-avatar{flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;}
+.deu-cab-txt{flex:1;min-width:0;}
+.deu-nombre{font-weight:700;font-size:15.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.deu-cab-total{text-align:right;display:flex;flex-direction:column;}
+.deu-cab-total b{font-size:20px;font-weight:800;}
+.deu-botones{display:flex;gap:8px;margin-top:12px;}
+.deu-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 4px;border-radius:var(--r-full);border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-family:var(--font);font-size:12.5px;font-weight:600;cursor:pointer;}
+.deu-btn-ok{color:#34C759;}
+.deu-btn-com{color:var(--accent);}
+.deu-seccion{margin:14px 0 6px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);}
+.deu-lista{display:flex;flex-direction:column;gap:6px;}
+.deu-mini{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:transform .15s ease;}
+.deu-mini:active{transform:scale(.98);}
+.deu-mini b{font-size:14.5px;font-weight:700;white-space:nowrap;}
+.deu-mini-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}
+.deu-mini-tit{font-size:13.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.deu-mini-fecha{font-size:11px;color:var(--ink-soft);}
+.deu-com{align-items:flex-start;}
+.deu-com-ico{flex:none;color:var(--accent);margin-top:1px;}
+.deu-com-texto{font-size:13.5px;line-height:1.4;white-space:pre-wrap;word-break:break-word;}
+.deu-pista{text-align:center;font-size:11.5px;color:var(--ink-soft);}
+.deu-input{display:block;width:100%;box-sizing:border-box;margin-bottom:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-family:var(--font);font-size:15px;}
+.deu-textarea{min-height:110px;resize:vertical;line-height:1.4;}
+.deu-tipo{display:flex;gap:6px;margin-bottom:10px;padding:4px;border-radius:var(--r-full);background:var(--surface-2);border:1px solid var(--line);}
+.deu-tipo button{flex:1;padding:9px 0;border:none;border-radius:var(--r-full);background:none;color:var(--ink-soft);font-family:var(--font);font-size:13px;font-weight:600;cursor:pointer;}
+.deu-tipo button.on{background:var(--accent);color:#fff;}
+.deu-sheet-p{color:var(--ink-soft);line-height:1.5;}
+.deu-sheet-btns{display:flex;gap:10px;margin-top:6px;}
+.deu-sheet-btns .primary-btn{flex:1;margin-top:0;}
+.deu-btn-borrar{background:rgba(255,59,48,.15) !important;color:#FF3B30 !important;}
+.aviso-badge{position:absolute;top:3px;right:5px;z-index:3;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;
+  border-radius:var(--r-full);background:#FF3B30;color:#fff;font:700 10px/16px var(--font);font-style:normal;text-align:center;
+  box-shadow:0 0 0 2px var(--surface, #fff);pointer-events:none;}
+.nav-item .aviso-badge{top:1px;right:calc(50% - 26px);}
+.metal-card .mc-name .aviso-badge{position:relative;top:-1px;right:auto;display:inline-block;vertical-align:middle;margin-left:8px;
+  min-width:20px;height:20px;font-size:11.5px;line-height:20px;letter-spacing:0;box-shadow:0 0 0 2px rgba(255,255,255,.85);}
+.wallet-tabs.scrollable .wallet-tab:has(.aviso-badge){padding-right:25px;}
+.wallet-tab .aviso-badge{top:2px;right:4px;}
+.nb-histbtn{position:relative;}
+.nb-histbtn .aviso-badge{top:-5px;right:-4px;}
+.nb-rev{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.02em;padding:1px 6px;margin-left:4px;
+  border-radius:var(--r-full);background:var(--danger-soft);color:var(--danger-text);vertical-align:1px;}
 .nb-search-wrap{display:flex;align-items:center;gap:8px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-full);padding:10px 14px;margin-bottom:10px;}
 .nb-search-wrap .nb-search-ico{flex:none;color:var(--ink-soft);}
 .nb-search-wrap input{flex:1;min-width:0;border:none;background:none;outline:none;font-family:var(--font);font-size:13.5px;color:var(--ink);}
@@ -3821,7 +3873,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       }
     }
     var quitar = function(){ sp.classList.add('hide'); setTimeout(function(){ if(sp && sp.parentNode) sp.parentNode.removeChild(sp); }, 680); };
-    window.addEventListener('load', function(){ setTimeout(quitar, 2200); });
+    window.addEventListener('load', function(){ setTimeout(quitar, 800); });
     setTimeout(quitar, 4000);
   })();
   if('serviceWorker' in navigator){
@@ -3949,7 +4001,10 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
     moon:'<path d="M20 13.4A8 8 0 1 1 10.6 4a6.3 6.3 0 0 0 9.4 9.4z"/>',
     sliders:'<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/>',
     eye:'<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
-    eyeOff:'<path d="M4 4l16 16"/><path d="M9.9 5.8A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 0 1-3 3.7M6.4 7.3C3.9 9 2.5 12 2.5 12S6 18.5 12 18.5c1.6 0 3-.4 4.2-1"/><path d="M10 10.2a3 3 0 0 0 4 4"/>'
+    eyeOff:'<path d="M4 4l16 16"/><path d="M9.9 5.8A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 0 1-3 3.7M6.4 7.3C3.9 9 2.5 12 2.5 12S6 18.5 12 18.5c1.6 0 3-.4 4.2-1"/><path d="M10 10.2a3 3 0 0 0 4 4"/>',
+    users:'<circle cx="9" cy="8.5" r="3.3"/><path d="M3 19.5c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M15.5 5.6a3.2 3.2 0 0 1 0 6"/><path d="M17.6 14.8c1.8.6 3 2.2 3.4 4.7"/>',
+    minus:'<path d="M5 12h14"/>',
+    message:'<path d="M4.5 5.5h15a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1H10l-4.5 3.5v-3.5h-1a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1z"/>'
   };
   function ic(name, size){
     size = size || 18;
@@ -4364,6 +4419,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       dayNotes:{},
       subRefunds:[],   /* reembolsos de suscripciones: su único rastro */
       subDelays:[],    /* aplazamientos: de qué fecha a qué fecha se movió */
+      deudores:[],
       periodo:'mes', version:CURRENT_VERSION };
   }
 
@@ -4391,9 +4447,10 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       .map(p=>({id:'platform:'+p.id, name:p.name, icon:p.icon || 'card'}));
     grupos.push({id:'__neo', name:'Neo bancos', icon:'card', hex:'#8E8E93', hijos:hijosDe(null)});
     (state.neoGroups || []).forEach(g=>grupos.push({id:'__neo:' + g.id, name:g.name, icon:'card', hex:'#8E8E93', hijos:hijosDe(g.id)}));
+    state.wallets.filter(w=>w.banco).forEach(w=>grupos.push({id:w.id, name:w.name, icon:w.icon, hex:w.hex}));
     const efectivo = state.wallets.find(w=>w.id === 'efectivo');
     if(efectivo) grupos.push({id:efectivo.id, name:efectivo.name, icon:efectivo.icon, hex:efectivo.hex});
-    state.wallets.filter(w=>w.id !== 'efectivo')
+    state.wallets.filter(w=>w.id !== 'efectivo' && !w.banco)
       .forEach(w=>grupos.push({id:w.id, name:w.name, icon:w.icon, hex:w.hex}));
     return grupos;
   }
@@ -4624,6 +4681,17 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
     if(!Array.isArray(merged.transactions)) merged.transactions = [];
     if(!Array.isArray(merged.subscriptions)) merged.subscriptions = [];
     if(!Array.isArray(merged.customCategories)) merged.customCategories = [];
+    if(!Array.isArray(merged.deudores)) merged.deudores = [];
+    /* PayPal ocupa el sitio de Pagas: su saldo y sus movimientos pasan a PayPal. */
+    if(!merged.paypalListo && Array.isArray(merged.wallets)){
+      let pp = merged.wallets.find(w=>w.banco === 'paypal');
+      if(!pp){
+        pp = merged.wallets.find(w=>w.id === 'pagas');
+        if(pp) Object.assign(pp, {name:'PayPal', icon:'card', hex:'#0070BA', banco:'paypal'});
+        else merged.wallets.push({id:'paypal', name:'PayPal', icon:'card', hex:'#0070BA', balance:0, banco:'paypal'});
+      }
+      merged.paypalListo = true;
+    }
     /* El tramo de tiempo guardado: si viene de una copia vieja o con un valor
        que ya no existe, se vuelve al mes en curso. */
     if(!periodoValido(merged.periodo)) merged.periodo = 'mes';
@@ -5214,7 +5282,15 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       /* El pago puntual nunca se cobra solo: al llegar el día te pregunta. */
       if(subLibre(sub) || subPuntual(sub) || sub.active === false || sub.autoCharge === false) return;
       while(startOfDay(sub.nextTs) <= today && guard++ < 400){
-        registerSubscriptionPayment(sub, sub.nextTs);
+        const delBanco = state.transactions.find(t=>t.fromBank && !t.subId && !t.transfer && t.kind === 'gasto' &&
+          t.account === (sub.account || 'banco') && Math.abs(t.amount - sub.amount) < 0.005 &&
+          Math.abs(t.ts - sub.nextTs) <= 4 * 86400000);
+        if(delBanco){
+          delBanco.subId = sub.id;
+          if(sub.kind === 'inversion') Object.assign(delBanco, {category:'Inversión', remaining:0, compensated:true});
+          else if(sub.category) delBanco.category = sub.category;
+          delete delBanco.revisar;
+        } else registerSubscriptionPayment(sub, sub.nextTs);
         sub.lastChargedTs = sub.nextTs;
         sub.nextTs = subAdvance(sub);
         charged++;
@@ -5849,7 +5925,11 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
   function patrimonioCard(opts){
     opts = opts || {};
     const d = consolidadoData();
-    const ref = d.capitalInicial > 0 ? d.capitalInicial : 1;
+    /* Los porcentajes salen de lo que dibuja la rueda (gastos + capital que
+       conservas). Con alguna cuenta en negativo el capital inicial puede bajar
+       hasta casi cero y los porcentajes se disparaban (8908 %). */
+    const dibujado = d.gastosTotales + Math.max(d.capitalTotal, 0);
+    const ref = dibujado > 0 ? dibujado : 1;
     const pctNum = v => (v/ref)*100;
     const pctTxt = v => { const p = pctNum(v); return (Math.round(p*10)/10).toFixed(p >= 10 || p === 0 ? 0 : 1).replace('.', ',') + '%'; };
 
@@ -6548,6 +6628,8 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       return {label:'Pago recurrente', detalle:'de un bloque que ya no está en la lista', icon:'repeat'};
     }
     if(t.transfer) return {label:'Traspaso entre tus cuentas', detalle:'mueve dinero, no es gasto ni ingreso', icon:'repeat'};
+    if(t.fromBank) return {label:'Del banco', detalle: t.revisar ? 'revisa la categoría: no estaba clara' : 'llegó solo y se ordenó solo', icon:'bank'};
+    if(t.bancoId) return {label:'Apuntado a mano', detalle:'y confirmado por el banco', icon:'edit'};
     return {label:'Apuntado a mano', detalle:'desde el botón de añadir', icon:'edit'};
   }
   /* Cuánto pesa este movimiento dentro de su categoría ese mes: sitúa la cifra
@@ -6563,6 +6645,36 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
     if(!(total > 0)) return null;
     return {pct: Math.round((t.amount/total)*100), total:+total.toFixed(2),
             mes: MESES[d.getMonth()] + ' ' + d.getFullYear()};
+  }
+
+  /* ---- Marca de "por revisar" ----
+     Un circulito rojo con el número, como el de mensajes nuevos de una app,
+     encima de cada bloque que tiene movimientos del banco sin ordenar bien. */
+  /* Cada sitio lleva su propia marca y se quita al entrar en él:
+       vNav     → el botón Carteras de abajo (se quita al entrar en Carteras)
+       vTab     → la pestaña Neo bancos o PayPal (al abrir esa pestaña)
+       revVisto → la tarjeta y el historial (al abrir la tarjeta)
+     El movimiento sigue con su etiqueta "Revisar" hasta que lo abras. */
+  function nRevisar(filtro, campo){
+    campo = campo || 'revVisto';
+    return state.transactions.filter(t=>t.revisar && !t[campo] && (!filtro || filtro(t))).length;
+  }
+  function marcaVisto(filtro, campos){
+    let n = 0;
+    state.transactions.forEach(t=>{
+      if(!t.revisar || !filtro(t)) return;
+      (campos || ['revVisto']).forEach(c=>{ if(!t[c]){ t[c] = true; n++; } });
+    });
+    if(n){ saveState(); queueMicrotask(pintaAvisos); }
+  }
+  function marcaHTML(n){ return n ? `<i class="aviso-badge" aria-label="${n} por revisar">${n > 9 ? '9+' : n}</i>` : ''; }
+  function pintaAvisos(){
+    const nav = document.querySelector('.nav-item[data-tab="carteras"]');
+    if(!nav) return;
+    const viejo = nav.querySelector('.aviso-badge');
+    if(viejo) viejo.remove();
+    const n = state && state.transactions ? nRevisar(null, 'vNav') : 0;
+    if(n) nav.insertAdjacentHTML('beforeend', marcaHTML(n));
   }
 
   function nbMovItem(t, prefijo, compacto){
@@ -6601,7 +6713,9 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       fila('Tipo', escapeHTML(tipo.label));
       fila('Origen', escapeHTML(origen.label) + '<i>' + escapeHTML(origen.detalle) + '</i>');
       fila('Cuenta', escapeHTML(acc.label) + '<i>ahora tiene ' + fmt(saldo) + '</i>');
-      fila('Fecha', escapeHTML(nbFechaLarga(t.ts)) + '<i>' + escapeHTML(new Date(t.ts).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})) + '</i>');
+      const horaTxt = new Date(t.ts).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+      fila('Fecha', escapeHTML(nbFechaLarga(t.ts)) + '<i>' + escapeHTML(
+        t.horaAprox === 'dia' ? 'el banco no da la hora' : t.horaAprox === 'hora' ? 'hacia las ' + horaTxt + ' (aprox.)' : horaTxt) + '</i>');
       fila('Importe', (isGasto?'-':'+') + fmt(t.amount), isGasto ? 'neg' : 'pos');
       if(peso) fila('Peso en su categoría', peso.pct + '%<i>de ' + fmt(peso.total) + ' en ' + escapeHTML(peso.mes) + '</i>');
       if(tipo.key === 'inversion'){
@@ -6614,12 +6728,14 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
         if(par) fila('La otra pata', escapeHTML(accountMeta(par.account).label) + '<i>' + (par.kind==='ingreso'?'recibe':'envía') + ' ' + fmt(par.amount) + '</i>');
       }
       if(t.note && t.note !== t.description) fila('Nota', escapeHTML(t.note));
+      if(t.mcc && MCC[t.mcc]) fila('Tipo de comercio', escapeHTML(MCC[t.mcc][0]));
+      if(t.textoBanco && t.textoBanco !== t.description) fila('Texto del banco', escapeHTML(t.textoBanco));
     }
 
     return `<div class="nb-it ${compacto?'compact':''} ${reemb?'ref':''}" data-row="${escapeHTML(key)}">
         <span class="nb-itd lg round" style="--lgc2:${hex};--lgc1:color-mix(in srgb,${hex} 58%,#fff);--lgsh:${hex}88">${ic(icono,13)}</span>
         <span class="nb-itm">
-          <span class="nb-itc">${escapeHTML(reemb ? 'Reembolso' : (t.category || '—'))}</span>
+          <span class="nb-itc">${escapeHTML(reemb ? 'Reembolso' : (t.category || '—'))}${t.revisar ? ' <i class="nb-rev">Revisar</i>' : ''}</span>
           ${compacto ? importe : ''}
           <span class="nb-its">${escapeHTML(compacto ? fmtDateShort(t.ts) : fmtDateShort(t.ts) + ' · ' + (reemb ? (t.cuentaTxt || '') : acc.label))}</span>
         </span>
@@ -6639,6 +6755,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
     return (t.category||'').toLowerCase().includes(q)
       || (t.description||'').toLowerCase().includes(q)
       || (t.note||'').toLowerCase().includes(q)
+      || (t.textoBanco||'').toLowerCase().includes(q)
       || acc.toLowerCase().includes(q)
       || txTipo(t).label.toLowerCase().includes(q);
   }
@@ -6675,6 +6792,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       if(desdeTs != null && t.ts < desdeTs) return false;
       if(hastaTs != null && t.ts > hastaTs) return false;
       if(nbTipoFiltro === 'reembolsos') return !!t.esReembolso;
+      if(nbTipoFiltro === 'revisar'){ if(t.revisar) Object.assign(t, {revVisto:true, vTab:true, vNav:true}); return !!t.revisar; }
       if(t.esReembolso && nbTipoFiltro !== 'todos') return false;
       if(!nbEsTipo(t, nbTipoFiltro)) return false;
       if(q) return nbCoincide(t, q);
@@ -6684,6 +6802,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
 
   function abreHistorialSheet(){
     const lista = nbHistorialFiltrado();
+    if(nbTipoFiltro === 'revisar'){ saveState(); queueMicrotask(pintaAvisos); }
     const visibles = lista.slice(0, nbHistLimit);
     /* Los reembolsos entran para que se vean, pero no suman: el dinero ya
        cuadró al borrarse el gasto original, y volver a contarlo mentiría. */
@@ -6731,6 +6850,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
         ${chip('gastos','arrowUp','Gastos')}
         ${chip('inversiones','trending','Inversiones')}
         ${chip('reembolsos','undo','Reembolsos')}
+        ${(state.transactions.some(t=>t.revisar) || nbTipoFiltro === 'revisar') ? chip('revisar','bolt','Por revisar') : ''}
         ${(nbFrom || nbTo) ? `<button type="button" class="nb-rclr" id="nbRangeClear">${ic('close',11)} Quitar fechas</button>` : ''}
       </div>
       <div class="nb-resumen">
@@ -6857,6 +6977,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
           <span class="hb-k">${LT('nb.historial','Historial General Por Fecha')}</span>
           <span class="hb-s">${state.transactions.length} movimiento${state.transactions.length===1?'':'s'}</span>
         </span>
+        ${marcaHTML(nRevisar())}
         <span class="hb-c">${ic('chevronRight',15)}</span>
       </button>
     </div>`;
@@ -7053,7 +7174,18 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
         const delta = t.kind === 'ingreso' ? diff : -diff;
         adjustAccount(t.account, delta);
       }
+      /* Lo que corriges en un movimiento del banco (categoría o nombre) se
+         recuerda para ese comercio. */
+      if(t.fromBank && t.comercio && (cat !== t.category || (desc && desc !== t.description))){
+        const bs = bancoSync();
+        const r = Object.assign({}, bs.reglas[t.comercio]);
+        if(cat !== t.category) r[t.kind] = cat;
+        if(desc && desc !== t.description) r.nombre = desc;
+        bs.reglas[t.comercio] = r;
+        setTimeout(enviaCategorias, 500);
+      }
       t.category = cat; t.description = desc; t.note = note;
+      delete t.revisar;
       t.amount = +amt.toFixed(2); t.ts = newTs;
       await saveState(); render();
       closeOverlay();
@@ -7073,6 +7205,14 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
         if(wasLongPress(el)) return;
         const k = el.dataset.row;
         nbOpenRow[k] = !nbOpenRow[k];
+        /* Abrir un movimiento marcado es revisarlo: se le quita la marca. */
+        const idFila = k.includes(':') ? k.split(':').slice(1).join(':') : k;
+        const tRev = nbOpenRow[k] && state.transactions.find(x=>x.id === idFila && x.revisar);
+        if(tRev){
+          delete tRev.revisar; tRev.revVisto = true;
+          const etiqueta = el.querySelector('.nb-rev'); if(etiqueta) etiqueta.remove();
+          saveState(); pintaAvisos();
+        }
         const x = cont.querySelector('[data-rowx="' + CSS.escape(k) + '"]');
         if(x) x.hidden = !nbOpenRow[k];
       };
@@ -8183,7 +8323,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       <div class="mc-head">
         <div class="mc-chip">${ic('chip',26)}</div>
       </div>
-      <div class="mc-name">${escapeHTML(p.name)}</div>
+      <div class="mc-name">${escapeHTML(p.name)}${marcaHTML(nRevisar(t=>t.account === 'platform:' + p.id))}</div>
       <div class="mc-bal ${p.balance<0?'negative':''}">${fmt(p.balance)}</div>
       ${(()=>{
         /* Debajo del saldo, lo que esta tarjeta ha movido dentro del tramo
@@ -8210,6 +8350,8 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
      rueda, disponible y el desglose de ingresos, gastos e inversiones. La
      tarjeta se queda limpia y la pantalla de detrás no se mueve. */
   function openPlatSheet(id){
+    marcaVisto(t=>t.account === 'platform:' + id, ['revVisto', 'vTab', 'vNav']);
+    document.querySelectorAll('.metal-card[data-pid="' + CSS.escape(id) + '"] .aviso-badge').forEach(b=>b.remove());
     const p = state.platforms.find(x=>x.id === id);
     if(!p) return;
     const accId = 'platform:' + p.id;
@@ -8632,6 +8774,12 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
     const btnQuitar = nombre => `<button class="ghost-btn glass-tap" id="removeWalletBtn" style="width:100%;margin-top:14px;color:var(--danger);">${ic('trash',14)} Eliminar "${escapeHTML(nombre)}"</button>`;
 
     const openWallet = state.wallets.find(w=>w.id === walletTab);
+    marcaVisto(()=>true, ['vNav']);
+    if(openWallet && openWallet.banco) marcaVisto(t=>t.account === openWallet.id, ['vTab', 'revVisto']);
+    if(walletTab === 'plataformas' || neoGrupo){
+      const enVista = new Set(platsVista.map(p=>'platform:' + p.id));
+      marcaVisto(t=>enVista.has(t.account), ['vTab']);
+    }
     let bloques = [];
     let body = '';
     if(nomAcc){
@@ -8690,7 +8838,8 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
        que creas tú llevan otro diseño para distinguirlas. El capital total vive
        ahora en el chip "Total" de arriba. */
     const fixedTab = (id, label, icon, key) =>
-      `<div class="wallet-tab fixed ${walletTab===id?'active':''}" data-w="${id}">${ic(icon,12)} ${L(key,label)}</div>`;
+      `<div class="wallet-tab fixed ${walletTab===id?'active':''}" data-w="${id}">${ic(icon,12)} ${L(key,label)}${
+        id === 'plataformas' ? marcaHTML(nRevisar(t=>{ const pl = state.platforms.find(x=>'platform:' + x.id === t.account); return pl && !pl.group; }, 'vTab')) : ''}</div>`;
     /* Efectivo va con Nómina y Neo bancos: es un bloque de serie, no una
        cartera que hayas creado tú, así que lleva su icono y no se borra. */
     /* Orden fijo: primero los neo bancos, luego la nómina y después el resto. */
@@ -8698,11 +8847,14 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
        relleno, con el icono pequeño del tipo de bloque del que nació. */
     const customTab = (id, label, icon) =>
       `<div class="wallet-tab custom ${walletTab===id?'active':''}" data-w="${escapeHTML(id)}"><i class="wt-tipo">${ic(icon,11)}</i>${escapeHTML(label)}</div>`;
+    /* Las carteras ligadas a un banco real (PayPal) van fijas, justo detrás de Neo bancos. */
+    const walletsBanco = state.wallets.filter(w=>w.banco);
     const tabsHTML = [fixedTab('nomina','Nómina','bank','tab.nomina'),
                       fixedTab('plataformas','Neo bancos','card','tab.neo')]
+      .concat(walletsBanco.map(w=>`<div class="wallet-tab fixed ${walletTab===w.id?'active':''}" data-w="${escapeHTML(w.id)}">${ic(w.icon || 'card',12)} ${escapeHTML(w.name)}${marcaHTML(nRevisar(t=>t.account === w.id, 'vTab'))}</div>`))
       .concat((state.nominas || []).map(n=>customTab('nomina:' + n.id, n.name, 'bank')))
       .concat((state.neoGroups || []).map(g=>customTab('neo:' + g.id, g.name, 'card')))
-      .concat(state.wallets.map(w=>customTab(w.id, w.name, w.icon || 'wallet')))
+      .concat(state.wallets.filter(w=>!w.banco).map(w=>customTab(w.id, w.name, w.icon || 'wallet')))
       .join('');
     if(!bloques.length && body) bloques = [{id:'contenido', name:'Contenido', html:body}];
     const scope = 'carteras-' + walletTab;
@@ -9450,6 +9602,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
       <div class="wallet-tabs">
         ${b('calendario','Calendario','calendar')}
         ${b('suscripciones','Pagos y citas','repeat')}
+        ${b('deudores','Deudores','users')}
       </div>
     </div>`;
   }
@@ -9461,6 +9614,230 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
         render();
       };
     });
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════════
+     DEUDORES — personas que te deben dinero
+     Cada deudor: { id, name, movimientos:[{id,ts,amount,note}], comentarios:[{id,ts,text}] }
+     amount > 0 → te deben más · amount < 0 → te han devuelto
+     Tocar un mini-bloque lo edita; mantenerlo pulsado lo borra.
+  ══════════════════════════════════════════════════════════════════════════ */
+  const DEU_PULSACION = 900;
+  function deudorTotal(d){ return (d.movimientos||[]).reduce((s,m)=>s+m.amount,0); }
+  function deuFecha(ts){ return new Date(ts).toLocaleDateString('es-ES',{day:'2-digit',month:'short',year:'2-digit'}); }
+  function deuBusca(did){ return (state.deudores||[]).find(x=>x.id===did); }
+  async function deuGuarda(){ await saveState(); closeOverlay(); renderSuscripciones(); }
+
+  function renderDeudoresHTML(){
+    const deudores = state.deudores || [];
+    const totalGlobal = deudores.reduce((s,d)=>s+deudorTotal(d),0);
+
+    const headerCard = `<div class="ledger-card tilt3d">
+      <div class="pc-head">
+        <div class="card-title big"><span class="ct-ico">${ic('users')}</span> Deudores</div>
+      </div>
+      ${deudores.length ? `<div class="deu-resumen">
+        <span>${deudores.length} persona${deudores.length===1?'':'s'}</span>
+        <b class="${totalGlobal>0?'deu-debe':'deu-ok'}">${fmt(Math.abs(totalGlobal))}</b>
+      </div>
+      <div class="deu-sub">${totalGlobal>=0?'te deben en total':'les debes tú en total'}</div>` :
+      `<p class="deu-vacio">Lleva la cuenta de lo que te deben. Añade a alguien, apunta lo que te debe y deja comentarios para acordarte de qué era cada cosa.</p>`}
+    </div>`;
+
+    const cards = deudores.map(d=>{
+      const total = deudorTotal(d);
+      const movs = (d.movimientos||[]).slice().sort((a,b)=>b.ts-a.ts);
+      const coms = (d.comentarios||[]).slice().sort((a,b)=>b.ts-a.ts);
+      const movsHTML = movs.map(m=>`
+        <div class="deu-mini" data-dmov="${escapeHTML(d.id)}|${escapeHTML(m.id)}" role="button" tabindex="0">
+          <div class="deu-mini-txt">
+            <span class="deu-mini-tit">${m.note?escapeHTML(m.note):(m.amount>0?'Deuda':'Pago recibido')}</span>
+            <span class="deu-mini-fecha">${deuFecha(m.ts)}</span>
+          </div>
+          <b class="${m.amount>0?'deu-debe':'deu-ok'}">${m.amount>0?'+':'−'}${fmt(Math.abs(m.amount))}</b>
+        </div>`).join('');
+      const comsHTML = coms.map(c=>`
+        <div class="deu-mini deu-com" data-dcom="${escapeHTML(d.id)}|${escapeHTML(c.id)}" role="button" tabindex="0">
+          <span class="deu-com-ico">${ic('message',14)}</span>
+          <div class="deu-mini-txt">
+            <span class="deu-com-texto">${escapeHTML(c.text)}</span>
+            <span class="deu-mini-fecha">${deuFecha(c.ts)}</span>
+          </div>
+        </div>`).join('');
+      const nMov = movs.length, nCom = coms.length;
+
+      return `<div class="ledger-card tilt3d deu-card">
+        <div class="deu-cab" data-dname="${escapeHTML(d.id)}" role="button" tabindex="0">
+          <div class="deu-avatar">${escapeHTML((d.name||'?')[0].toUpperCase())}</div>
+          <div class="deu-cab-txt">
+            <div class="deu-nombre">${escapeHTML(d.name)}</div>
+            <div class="deu-sub">${nMov} apunte${nMov===1?'':'s'} · ${nCom} comentario${nCom===1?'':'s'}</div>
+          </div>
+          <div class="deu-cab-total">
+            <b class="${total>0?'deu-debe':'deu-ok'}">${fmt(Math.abs(total))}</b>
+            <span class="deu-sub">${total>0?'te debe':total<0?'le debes':'en paz'}</span>
+          </div>
+        </div>
+        <div class="deu-botones">
+          <button class="deu-btn" data-dadd="${escapeHTML(d.id)}">${ic('plus',13)} Deuda</button>
+          <button class="deu-btn deu-btn-ok" data-dpay="${escapeHTML(d.id)}">${ic('minus',13)} Pago</button>
+          <button class="deu-btn deu-btn-com" data-dnewcom="${escapeHTML(d.id)}">${ic('message',13)} Comentario</button>
+        </div>
+        ${nMov?`<div class="deu-seccion">Lo que te debe</div><div class="deu-lista">${movsHTML}</div>`:''}
+        ${nCom?`<div class="deu-seccion">Comentarios</div><div class="deu-lista">${comsHTML}</div>`:''}
+      </div>`;
+    }).join('');
+
+    return `<div class="screen-pad deu-pantalla">
+      ${headerCard}
+      ${cards}
+      <button class="primary-btn glass-tap" id="addDeudorBtn">${ic('plus',15)} Añadir deudor</button>
+      ${deudores.length?`<div class="deu-pista">Toca para editar · mantén pulsado para borrar</div>`:''}
+    </div>`;
+  }
+
+  /* Tocar → editar; mantener → borrar. Sirve igual para la cabecera de la
+     persona, sus apuntes y sus comentarios. */
+  function deuToqueYPulsado(el, alTocar, alMantener){
+    attachLongPress(el, ()=>{ if(!editMode) alMantener(); }, DEU_PULSACION);
+    el.onclick = ()=>{ if(editMode || wasLongPress(el)) return; alTocar(); };
+    el.onkeydown = e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); alTocar(); } };
+  }
+
+  function bindDeudores(cont){
+    const addBtn = cont.querySelector('#addDeudorBtn');
+    if(addBtn) addBtn.onclick = ()=>{ if(!editMode) abreDeudorNombre(null); };
+
+    cont.querySelectorAll('[data-dadd]').forEach(b=>{ b.onclick = ()=>{ if(!editMode) abreMovDeudor(b.dataset.dadd, null, 1); }; });
+    cont.querySelectorAll('[data-dpay]').forEach(b=>{ b.onclick = ()=>{ if(!editMode) abreMovDeudor(b.dataset.dpay, null, -1); }; });
+    cont.querySelectorAll('[data-dnewcom]').forEach(b=>{ b.onclick = ()=>{ if(!editMode) abreComDeudor(b.dataset.dnewcom, null); }; });
+
+    cont.querySelectorAll('[data-dname]').forEach(el=>{
+      const did = el.dataset.dname;
+      deuToqueYPulsado(el, ()=>abreDeudorNombre(did), ()=>{
+        const d = deuBusca(did); if(!d) return;
+        deuConfirmaBorrar(`¿Eliminar a <b>${escapeHTML(d.name)}</b> con todos sus apuntes y comentarios?`, async ()=>{
+          state.deudores = state.deudores.filter(x=>x.id!==did);
+          await deuGuarda();
+        });
+      });
+    });
+    cont.querySelectorAll('[data-dmov]').forEach(el=>{
+      const [did, mid] = el.dataset.dmov.split('|');
+      deuToqueYPulsado(el, ()=>abreMovDeudor(did, mid), ()=>{
+        const d = deuBusca(did); if(!d) return;
+        const m = (d.movimientos||[]).find(x=>x.id===mid); if(!m) return;
+        deuConfirmaBorrar(`¿Borrar el apunte de <b>${fmt(Math.abs(m.amount))}</b>${m.note?' ('+escapeHTML(m.note)+')':''}?`, async ()=>{
+          d.movimientos = d.movimientos.filter(x=>x.id!==mid);
+          await deuGuarda();
+        });
+      });
+    });
+    cont.querySelectorAll('[data-dcom]').forEach(el=>{
+      const [did, cid] = el.dataset.dcom.split('|');
+      deuToqueYPulsado(el, ()=>abreComDeudor(did, cid), ()=>{
+        const d = deuBusca(did); if(!d) return;
+        deuConfirmaBorrar('¿Borrar este comentario?', async ()=>{
+          d.comentarios = (d.comentarios||[]).filter(x=>x.id!==cid);
+          await deuGuarda();
+        });
+      });
+    });
+  }
+
+  function deuConfirmaBorrar(textoHTML, alBorrar){
+    openOverlay(`<h3>Eliminar</h3>
+      <p class="deu-sheet-p">${textoHTML}</p>
+      <div class="deu-sheet-btns">
+        <button class="primary-btn glass-tap" id="dDelNo">Cancelar</button>
+        <button class="primary-btn glass-tap deu-btn-borrar" id="dDelSi">Eliminar</button>
+      </div>`);
+    sheetBody.querySelector('#dDelNo').onclick = closeOverlay;
+    sheetBody.querySelector('#dDelSi').onclick = alBorrar;
+  }
+
+  function abreDeudorNombre(did){
+    const d = did ? deuBusca(did) : null;
+    openOverlay(`<h3>${d?'Editar deudor':'Nuevo deudor'}</h3>
+      <input id="dNombre" class="deu-input" type="text" placeholder="Nombre" maxlength="40" value="${d?escapeHTML(d.name):''}">
+      <div class="deu-sheet-btns">
+        <button class="primary-btn glass-tap" id="dNomCan">Cancelar</button>
+        <button class="primary-btn glass-tap" id="dNomOk">${d?'Guardar':'Añadir'}</button>
+      </div>`);
+    const inp = sheetBody.querySelector('#dNombre');
+    setTimeout(()=>inp && inp.focus(), 100);
+    sheetBody.querySelector('#dNomCan').onclick = closeOverlay;
+    sheetBody.querySelector('#dNomOk').onclick = async ()=>{
+      const nombre = inp.value.trim();
+      if(!nombre){ inp.focus(); return; }
+      if(d) d.name = nombre;
+      else (state.deudores = state.deudores || []).push({ id:'deu-'+Date.now(), name:nombre, movimientos:[], comentarios:[] });
+      await deuGuarda();
+    };
+  }
+
+  /* Un apunte de dinero: nuevo (mid null, con signo) o existente (mid). */
+  function abreMovDeudor(did, mid, signo){
+    const d = deuBusca(did); if(!d) return;
+    const m = mid ? (d.movimientos||[]).find(x=>x.id===mid) : null;
+    if(mid && !m) return;
+    let tipo = m ? (m.amount>0 ? 1 : -1) : signo;
+    const fechaVal = new Date((m ? m.ts : Date.now()) - new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+    openOverlay(`<h3>${m?'Editar apunte':(tipo>0?'Nueva deuda':'Pago recibido')} · ${escapeHTML(d.name)}</h3>
+      <div class="deu-tipo">
+        <button type="button" data-dtipo="1" class="${tipo>0?'on':''}">Me debe</button>
+        <button type="button" data-dtipo="-1" class="${tipo<0?'on':''}">Me ha pagado</button>
+      </div>
+      <input id="dMonto" class="deu-input" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="Importe" value="${m?Math.abs(m.amount):''}">
+      <input id="dNota" class="deu-input" type="text" maxlength="60" placeholder="Concepto (ej. cena del viernes)" value="${m&&m.note?escapeHTML(m.note):''}">
+      <input id="dFecha" class="deu-input" type="date" value="${fechaVal}">
+      <div class="deu-sheet-btns">
+        <button class="primary-btn glass-tap" id="dMovCan">Cancelar</button>
+        <button class="primary-btn glass-tap" id="dMovOk">Guardar</button>
+      </div>`);
+    sheetBody.querySelectorAll('[data-dtipo]').forEach(b=>{
+      b.onclick = ()=>{
+        tipo = parseInt(b.dataset.dtipo,10);
+        sheetBody.querySelectorAll('[data-dtipo]').forEach(x=>x.classList.toggle('on', x===b));
+      };
+    });
+    const inpM = sheetBody.querySelector('#dMonto');
+    if(!m) setTimeout(()=>inpM && inpM.focus(), 100);
+    sheetBody.querySelector('#dMovCan').onclick = closeOverlay;
+    sheetBody.querySelector('#dMovOk').onclick = async ()=>{
+      const val = parseFloat(String(inpM.value).replace(',','.'));
+      if(!val || val<=0){ inpM.focus(); return; }
+      const nota = sheetBody.querySelector('#dNota').value.trim();
+      const f = sheetBody.querySelector('#dFecha').value;
+      const ahora = new Date();
+      let ts = f ? new Date(f+'T'+String(ahora.getHours()).padStart(2,'0')+':'+String(ahora.getMinutes()).padStart(2,'0')).getTime() : Date.now();
+      if(m && f === fechaVal) ts = m.ts;
+      if(m){ m.amount = tipo*val; m.note = nota; m.ts = ts; }
+      else (d.movimientos = d.movimientos || []).push({ id:'mov-'+Date.now(), ts, amount:tipo*val, note:nota });
+      await deuGuarda();
+    };
+  }
+
+  function abreComDeudor(did, cid){
+    const d = deuBusca(did); if(!d) return;
+    const c = cid ? (d.comentarios||[]).find(x=>x.id===cid) : null;
+    if(cid && !c) return;
+    openOverlay(`<h3>${c?'Editar comentario':'Nuevo comentario'} · ${escapeHTML(d.name)}</h3>
+      <textarea id="dCom" class="deu-input deu-textarea" maxlength="400" placeholder="Ej. Me devuelve la mitad cuando cobre">${c?escapeHTML(c.text):''}</textarea>
+      <div class="deu-sheet-btns">
+        <button class="primary-btn glass-tap" id="dComCan">Cancelar</button>
+        <button class="primary-btn glass-tap" id="dComOk">Guardar</button>
+      </div>`);
+    const ta = sheetBody.querySelector('#dCom');
+    setTimeout(()=>{ if(ta){ ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); } }, 100);
+    sheetBody.querySelector('#dComCan').onclick = closeOverlay;
+    sheetBody.querySelector('#dComOk').onclick = async ()=>{
+      const texto = ta.value.trim();
+      if(!texto){ ta.focus(); return; }
+      if(c) c.text = texto;
+      else (d.comentarios = d.comentarios || []).push({ id:'com-'+Date.now(), ts:Date.now(), text:texto });
+      await deuGuarda();
+    };
   }
 
   function renderSuscripciones(){
@@ -9560,6 +9937,13 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
        Lo que apuntas en un día acaba siendo un bloque de esta lista, así que
        las dos vistas van juntas y se cambia entre ellas con el mismo selector
        que las carteras. Encima del mando del tiempo, porque manda sobre él. */
+    if(subTab === 'deudores'){
+      root.innerHTML = subSwitchHTML() + renderDeudoresHTML();
+      bindSubSwitch(root);
+      bindDeudores(root);
+      return;
+    }
+
     if(subTab === 'calendario'){
       /* Sin el selector Sem/Mes/90d/Año/Todo: el calendario se mueve con sus
          propias flechas y aquel selector no le cambiaba nada. */
@@ -10418,6 +10802,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
 
   /* ============ ROOT RENDER / NAV ============ */
   function render(){
+    queueMicrotask(pintaAvisos);
     /* En Inicio la cabecera va encima del bloque de saldo con degradado. */
     document.body.classList.toggle('on-inicio', !!state.onboarded && !(askingSalary || nominaPendiente()) && activeTab === 'inicio');
     if(!state.onboarded){
@@ -10440,7 +10825,7 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
     document.getElementById('headerTitle').textContent =
       activeTab==='inicio' ? saludoHora() :
       activeTab==='limites' ? 'Límites' :
-      activeTab==='suscripciones' ? (subTab==='calendario' ? 'Calendario' : 'Pagos') : 'Carteras';
+      activeTab==='suscripciones' ? (subTab==='calendario' ? 'Calendario' : subTab==='deudores' ? 'Deudores' : 'Pagos') : 'Carteras';
     if(activeTab==='inicio') renderInicio();
     else if(activeTab==='limites') renderLimitesTab();
     else if(activeTab==='suscripciones') renderSuscripciones();
@@ -11758,7 +12143,475 @@ main:has(> .wallet-tabs-wrap:not(.sub-switch)) .wallet-lead .pc-head .wl-k{margi
        en cuanto se abre la app, y a partir de ahí se vigilan cada medio minuto. */
     arrancaVigilanteNotas();
     setTimeout(compruebaNotasVencidas, charged ? 3600 : 900);
+
+    /* El banco se mira al abrir la app, al volver a ella y cada 5 minutos
+       mientras está abierta. */
+    sincronizaBancos(true);
+    document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState === 'visible') sincronizaBancos(); });
+    setInterval(()=>sincronizaBancos(), 5 * 60 * 1000);
   })();
+
+  /* ══════════════════════════════════════════════════════════════════════════
+     SINCRONIZACIÓN BANCARIA — Enable Banking → servidor de Cloudflare → aquí
+     Cada movimiento cae en la tarjeta de Neobancos de su banco y le cambia el
+     saldo. La categoría sale, por orden: de lo que tú corregiste antes para
+     ese comercio, de la IA del servidor, y de palabras clave.
+     Un gasto en un banco y un ingreso igual en otro, con pinta de traspaso,
+     se convierten en traspaso. Lo pagado con PayPal desde un banco se apunta
+     como traspaso a PayPal: el gasto de verdad es el que trae PayPal.
+  ══════════════════════════════════════════════════════════════════════════ */
+  const SYNC_URL = 'https://leister-sync.stevencristian10.workers.dev';
+  /* La clave del servidor no va en el código: se pide una vez y se guarda en este dispositivo. */
+  const SYNC_KEY_LS = 'leister:syncKey';
+  function claveSync(){ try{ return localStorage.getItem(SYNC_KEY_LS) || ''; }catch(e){ return ''; } }
+  const SYNC_CADA_MS = 2 * 60 * 1000;
+  const TRASPASO_VENTANA_MS = 3 * 86400000;
+  const BANCOS_APP = {
+    revolut:       {name:'Revolut',        icon:'card'},
+    kutxabank:     {name:'Kutxabank',      icon:'bank'},
+    traderepublic: {name:'Trade Republic', icon:'trending'},
+    paypal:        {name:'PayPal',         icon:'card'},
+  };
+  const PALABRAS_GASTO = [
+    [/mercadona|lidl|aldi|eroski|carrefour|\bdia\b|\bbm\b|consum|alcampo|hipercor|supermercado|restaurante|\bbar\b|cafeteria|burger|mcdonald|\bkfc\b|telepizza|domino|glovo|just ?eat|uber ?eats|deliveroo|panaderia|pasteleria/, 'Comida'],
+    [/repsol|cepsa|galp|\bbp\b|shell|petronor|gasolinera|renfe|bilbobus|bizkaibus|metro bilbao|euskotren|\btaxi\b|cabify|\buber\b|\bbolt\b|parking|aparcamiento|peaje|autopista|ryanair|vueling|iberia/, 'Transporte'],
+    [/farmacia|clinica|dentista|medico|hospital|peluqueria|barberia|optica|sanitas|adeslas|gimnasio|fitness/, 'Salud y cuidado'],
+    [/netflix|spotify|disney|\bhbo\b|prime video|\bcine|teatro|ticketmaster|entradas|steam|playstation|xbox|nintendo|booking|airbnb|hotel/, 'Ocio'],
+    [/anthropic|claude|openai|chatgpt|github|google one|icloud|apple\.com|microsoft|adobe|notion|cursor/, 'IA y software'],
+    [/iberdrola|endesa|naturgy|totalenergies|holaluz|aguas|alquiler|comunidad de|vodafone|movistar|orange|\bdigi\b|masmovil|yoigo|euskaltel|jazztel|pepephone|lowi/, 'Vivienda'],
+    [/amazon|aliexpress|zara|mango|bershka|pull ?bear|primark|decathlon|zalando|shein|pccomponentes|media ?markt|fnac|ikea|leroy/, 'Compras'],
+    [/libreria|udemy|coursera|domestika|academia|matricula|universidad/, 'Educación'],
+    [/hacienda|aeat|agencia tributaria|\bmulta|prestamo|financiacion|cofidis|cetelem/, 'Deudas e impuestos'],
+  ];
+  const PALABRAS_INGRESO = [
+    [/nomina|salario|sueldo|payroll/, 'Sueldo'],
+    [/devolucion|reembolso|refund/, 'Devolución o reembolso'],
+    [/interes|dividend|interest|zinsen|rendimiento/, 'Intereses y dividendos'],
+    [/wallapop|vinted|\bventa\b|\bsell\b|verkauf/, 'Venta'],
+    [/bizum|transferencia|transfer/, 'Bizum o transferencia'],
+  ];
+  const RE_INVERSION_TR = /\b(buy order|kauforder|savings ?plan|sparplan|plan de inversion|ejecucion|orden de compra|compra de valores)\b|\b[a-z]{2}[a-z0-9]{9}\d\b/;
+  /* Tipos de movimiento que no son una compra normal. */
+  const RE_CAJERO   = /cajero|\batm\b|reintegro|retirada de efectivo|retiro de efectivo|cash withdrawal|disposicion (de )?efectivo|bargeld/;
+  const RE_BIZUM    = /bizum/;
+  const RE_COMISION = /comision|commission|\bfees?\b|cuota (de )?(mantenimiento|tarjeta|anual)|gebuhr|entgelt/;
+  const RE_DEVOLUC  = /devolucion|reembolso|refund|anulacion|reversal|chargeback|erstattung|abono de compra/;
+  const RE_NOMINA   = /nomina|salario|sueldo|payroll|haberes/;
+  const RE_HUCHA    = /hucha|vault|pocket|savings|espacio de ahorro/;
+  const RE_TRASPASO = /transfer|traspaso|recarga|top.?up|revolut|kutxa|paypal|trade republic|deposito/;
+
+  let syncEnCurso = false, syncUltimo = 0, avisoPermisos = false, claveSyncPedida = false;
+
+  function pideClaveSync(incorrecta){
+    if(claveSyncPedida && !incorrecta) return;
+    claveSyncPedida = true;
+    setTimeout(()=>{
+      if(overlay.classList.contains('show')) return;
+      openOverlay(`<h3>${ic('bank',16)} Conectar con tus bancos</h3>
+        <p style="color:var(--ink-soft);font-size:13.5px;line-height:1.5;margin:0 0 12px;">${incorrecta ? '<b>La clave no es correcta.</b> ' : ''}Pega la clave de tu servidor de sincronización. Solo se pide una vez y se queda guardada en este dispositivo.</p>
+        <input type="password" id="syncKeyIn" class="deu-input" placeholder="Clave del servidor" autocomplete="off" />
+        <div class="sheet-actions">
+          <button class="ghost-btn" id="syncKeyNo">Ahora no</button>
+          <button class="primary-btn glass-tap" id="syncKeyOk" style="margin-top:0;">Guardar</button>
+        </div>`);
+      const inp = sheetBody.querySelector('#syncKeyIn');
+      sheetBody.querySelector('#syncKeyNo').onclick = closeOverlay;
+      sheetBody.querySelector('#syncKeyOk').onclick = ()=>{
+        const k = inp.value.trim();
+        if(!k){ inp.focus(); return; }
+        try{ localStorage.setItem(SYNC_KEY_LS, k); }catch(e){}
+        iaFirmaEnviada = '';
+        closeOverlay();
+        sincronizaBancos(true);
+      };
+    }, incorrecta ? 0 : 1500);
+  }
+
+  function normaliza(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function claveComercio(desc){
+    return normaliza(desc).replace(/[^a-z ]+/g, ' ').replace(/\s+/g, ' ').trim()
+      .split(' ').filter(w=>w.length > 1).slice(0, 3).join(' ');
+  }
+  function bancoSync(){
+    if(!state.bancoSync || typeof state.bancoSync !== 'object') state.bancoSync = {};
+    const bs = state.bancoSync;
+    if(!Array.isArray(bs.importados)) bs.importados = [];
+    if(!bs.reglas || typeof bs.reglas !== 'object') bs.reglas = {};
+    return bs;
+  }
+
+  /* Dónde cae cada banco real: PayPal en su propia hoja (junto a Neo bancos) y
+     el resto en su tarjeta de Neo bancos. Si no existe, se crea. */
+  function cuentaDeBanco(bancoId, bancoNombre){
+    const w = state.wallets.find(x=>x.banco === bancoId);
+    if(w) return w.id;
+    if(bancoId === 'paypal'){
+      const nueva = {id:'paypal', name:'PayPal', icon:'card', hex:'#0070BA', balance:0, banco:'paypal'};
+      state.wallets.push(nueva);
+      return nueva.id;
+    }
+    let p = state.platforms.find(x=>x.id === bancoId)
+      || state.platforms.find(x=>normaliza(x.name).replace(/[^a-z0-9]/g, '') === bancoId);
+    if(!p){
+      const base = BANCOS_APP[bancoId] || {name: bancoNombre || bancoId, icon:'card'};
+      p = {id: bancoId, name: base.name, icon: base.icon, balance: 0, metal: nextFreeMetal()};
+      state.platforms.push(p);
+    }
+    return 'platform:' + p.id;
+  }
+
+  /* ---- Los nombres raros que ponen los bancos ----
+     Cada banco escribe el comercio a su manera ("AMZN Mktp ES*2K4", "UBR* PENDING",
+     "COMPRA TARJ. 4567XXXX EROSKI CITY-BILBAO"). Esta lista reconoce los más
+     comunes y les pone su nombre de verdad y su categoría, sin gastar IA. */
+  const COMERCIOS = [
+    [/amzn|amazon/, 'Amazon', 'Compras'], [/aliexpress/, 'AliExpress', 'Compras'], [/\btemu\b/, 'Temu', 'Compras'],
+    [/shein/, 'Shein', 'Compras'], [/zalando/, 'Zalando', 'Compras'], [/\bzara\b/, 'Zara', 'Compras'],
+    [/primark/, 'Primark', 'Compras'], [/decathlon/, 'Decathlon', 'Compras'], [/\bikea\b/, 'IKEA', 'Compras'],
+    [/leroy ?merlin/, 'Leroy Merlin', 'Compras'], [/media ?markt/, 'MediaMarkt', 'Compras'],
+    [/pc ?componentes/, 'PcComponentes', 'Compras'], [/corte ingles|hipercor/, 'El Corte Inglés', 'Compras'],
+    [/wallapop/, 'Wallapop', 'Compras'], [/vinted/, 'Vinted', 'Compras'],
+    [/mercadona/, 'Mercadona', 'Comida'], [/eroski/, 'Eroski', 'Comida'], [/\blidl\b/, 'Lidl', 'Comida'],
+    [/\baldi\b/, 'Aldi', 'Comida'], [/carrefour/, 'Carrefour', 'Comida'], [/alcampo/, 'Alcampo', 'Comida'],
+    [/supermercados? dia|\bdia %|\bdia\b.*(supermerc|tienda)/, 'Dia', 'Comida'], [/\bbm\b.*super|bm supermercados/, 'BM', 'Comida'],
+    [/consum\b/, 'Consum', 'Comida'], [/mcdonald|mc donald/, "McDonald's", 'Comida'], [/burger king/, 'Burger King', 'Comida'],
+    [/telepizza/, 'Telepizza', 'Comida'], [/domino.?s/, "Domino's", 'Comida'], [/\bkfc\b/, 'KFC', 'Comida'],
+    [/glovo/, 'Glovo', 'Comida'], [/just ?eat/, 'Just Eat', 'Comida'], [/deliveroo/, 'Deliveroo', 'Comida'],
+    [/uber ?\*? ?eats|ubr\*? ?eats/, 'Uber Eats', 'Comida'], [/starbucks/, 'Starbucks', 'Comida'],
+    [/\buber\b|ubr\*|ubr pending/, 'Uber', 'Transporte'], [/cabify/, 'Cabify', 'Transporte'], [/bolt\.eu|\bbolt\b/, 'Bolt', 'Transporte'],
+    [/repsol/, 'Repsol', 'Transporte'], [/cepsa|moeve/, 'Cepsa', 'Transporte'], [/\bgalp\b/, 'Galp', 'Transporte'],
+    [/petronor/, 'Petronor', 'Transporte'], [/\bshell\b/, 'Shell', 'Transporte'], [/renfe/, 'Renfe', 'Transporte'],
+    [/bizkaibus/, 'Bizkaibus', 'Transporte'], [/bilbobus/, 'Bilbobus', 'Transporte'], [/metro ?bilbao/, 'Metro Bilbao', 'Transporte'],
+    [/euskotren/, 'Euskotren', 'Transporte'], [/ryanair/, 'Ryanair', 'Transporte'], [/vueling/, 'Vueling', 'Transporte'],
+    [/iberia/, 'Iberia', 'Transporte'], [/blablacar/, 'BlaBlaCar', 'Transporte'],
+    [/netflix/, 'Netflix', 'Ocio'], [/spotify/, 'Spotify', 'Ocio'], [/disney ?plus|disneyplus|disney\+/, 'Disney+', 'Ocio'],
+    [/\bhbo\b|max\.com/, 'Max', 'Ocio'], [/prime ?video|primevideo/, 'Prime Video', 'Ocio'], [/steam(games|powered)?\b/, 'Steam', 'Ocio'],
+    [/playstation|\bpsn\b/, 'PlayStation', 'Ocio'], [/xbox/, 'Xbox', 'Ocio'], [/nintendo/, 'Nintendo', 'Ocio'],
+    [/booking\.com/, 'Booking', 'Ocio'], [/airbnb/, 'Airbnb', 'Ocio'], [/ticketmaster/, 'Ticketmaster', 'Ocio'],
+    [/openai|chatgpt/, 'ChatGPT', 'IA y software'], [/anthropic|claude\.ai/, 'Claude', 'IA y software'],
+    [/github/, 'GitHub', 'IA y software'], [/apple\.com|itunes|apple services/, 'Apple', 'IA y software'],
+    [/google ?\*|google play|google one|googl/, 'Google', 'IA y software'], [/microsoft|msft/, 'Microsoft', 'IA y software'],
+    [/adobe/, 'Adobe', 'IA y software'], [/notion/, 'Notion', 'IA y software'], [/canva/, 'Canva', 'IA y software'],
+    [/iberdrola/, 'Iberdrola', 'Vivienda'], [/endesa/, 'Endesa', 'Vivienda'], [/naturgy/, 'Naturgy', 'Vivienda'],
+    [/vodafone/, 'Vodafone', 'Vivienda'], [/movistar|telefonica/, 'Movistar', 'Vivienda'], [/orange/, 'Orange', 'Vivienda'],
+    [/\bdigi\b/, 'Digi', 'Vivienda'], [/masmovil/, 'MásMóvil', 'Vivienda'], [/euskaltel/, 'Euskaltel', 'Vivienda'],
+    [/pepephone/, 'Pepephone', 'Vivienda'], [/\blowi\b/, 'Lowi', 'Vivienda'], [/yoigo/, 'Yoigo', 'Vivienda'],
+    [/udemy/, 'Udemy', 'Educación'], [/coursera/, 'Coursera', 'Educación'], [/domestika/, 'Domestika', 'Educación'],
+  ];
+  /* Prefijos de las pasarelas de pago: lo de detrás es el comercio. */
+  const RE_PASARELA = /^(paypal\s*\*|pp\s*\*|sumup\s*\*|sq\s*\*|zettle_?\s*\*|izettle\s*\*|stripe\s*\*?|ztl\s*\*|mp\s*\*|sp\s*\*|tst\*\s*)/i;
+  /* El código de actividad (MCC) que manda el banco dice qué clase de comercio es. */
+  const MCC = {
+    '5411':['Supermercado','Comida'], '5422':['Carnicería','Comida'], '5441':['Pastelería','Comida'], '5451':['Lácteos','Comida'],
+    '5462':['Panadería','Comida'], '5499':['Alimentación','Comida'], '5812':['Restaurante','Comida'], '5814':['Comida rápida','Comida'],
+    '5813':['Bar','Ocio'], '7832':['Cine','Ocio'], '7922':['Espectáculos','Ocio'], '7011':['Hotel','Ocio'], '7996':['Parque de ocio','Ocio'],
+    '5815':['Contenido digital','Ocio'], '5816':['Juegos digitales','Ocio'], '5817':['Apps','IA y software'], '5818':['Servicios digitales','IA y software'],
+    '5734':['Software','IA y software'], '7372':['Software','IA y software'],
+    '5541':['Gasolinera','Transporte'], '5542':['Gasolinera','Transporte'], '4111':['Transporte público','Transporte'],
+    '4112':['Tren','Transporte'], '4121':['Taxi o VTC','Transporte'], '4131':['Autobús','Transporte'], '4511':['Aerolínea','Transporte'],
+    '7523':['Parking','Transporte'], '4784':['Peaje','Transporte'], '7512':['Alquiler de coche','Transporte'],
+    '5912':['Farmacia','Salud y cuidado'], '8011':['Médico','Salud y cuidado'], '8021':['Dentista','Salud y cuidado'],
+    '8062':['Hospital','Salud y cuidado'], '8043':['Óptica','Salud y cuidado'], '7230':['Peluquería','Salud y cuidado'],
+    '7997':['Gimnasio o club','Salud y cuidado'], '7298':['Spa o estética','Salud y cuidado'],
+    '5311':['Grandes almacenes','Compras'], '5651':['Ropa','Compras'], '5691':['Ropa','Compras'], '5699':['Ropa y complementos','Compras'],
+    '5661':['Zapatería','Compras'], '5732':['Electrónica','Compras'], '5712':['Muebles','Compras'], '5200':['Bricolaje','Compras'],
+    '5945':['Juguetería','Compras'], '5999':['Tienda','Compras'], '5300':['Mayorista','Compras'], '5964':['Venta por internet','Compras'],
+    '5942':['Librería','Educación'], '8220':['Universidad','Educación'], '8299':['Formación','Educación'],
+    '4814':['Telefonía','Vivienda'], '4899':['TV e internet','Vivienda'], '4900':['Luz, agua o gas','Vivienda'], '6513':['Alquiler','Vivienda'],
+    '9311':['Impuestos','Deudas e impuestos'], '9222':['Multas','Deudas e impuestos'], '6011':['Cajero','']
+  };
+  function comercioConocido(raw){
+    const tx = normaliza([raw.description, raw.detalle].filter(Boolean).join(' '));
+    const c = COMERCIOS.find(([re])=>re.test(tx));
+    return c ? {nombre: c[1], cat: c[2]} : null;
+  }
+
+  /* Sin IA: quita prefijos de pasarela, números largos y las mayúsculas del banco. */
+  function limpiaNombre(desc){
+    let s = String(desc || '')
+      .replace(/^(compra\s+(tarj\.?|tarjeta|con tarjeta)\s*|pago\s+(en|con tarjeta)\s+|card\s+payment\s+to\s+|recibo\s+)/i, '')
+      .replace(RE_PASARELA, '')
+      .replace(/\b[\dx*]{4,}\b/gi, '').replace(/[*#]+/g, ' ')
+      .replace(/[\s,-]+(es|esp|spain|espana|bilbao|vizcaya|bizkaia|madrid|barcelona|lu|luxembourg|ie|dublin)$/i, '')
+      .replace(/\s{2,}/g, ' ').trim();
+    if(s && s === s.toUpperCase()) s = s.toLowerCase().replace(/(^|[\s\-/.])(\p{L})/gu, (m, a, b)=>a + b.toUpperCase());
+    return s.slice(0, 40) || 'Movimiento bancario';
+  }
+  function nombreBanco(raw){
+    const regla = bancoSync().reglas[claveComercio(raw.description)];
+    const conocido = comercioConocido(raw);
+    return (regla && regla.nombre) || (conocido && conocido.nombre) || raw.nombreIA || limpiaNombre(raw.description);
+  }
+
+  function textoBanco(raw){
+    return normaliza([raw.description, raw.detalle, raw.contraparte, raw.codigo].filter(Boolean).join(' '));
+  }
+  /* Qué clase de movimiento es, antes de mirar la categoría. */
+  function tipoBanco(raw, kind){
+    const tx = textoBanco(raw);
+    if(raw.banco === 'traderepublic' && kind === 'gasto' && RE_INVERSION_TR.test(tx)) return 'inversion';
+    if(raw.banco === 'revolut' && RE_HUCHA.test(tx)) return 'hucha';
+    if(kind === 'gasto' && (raw.mcc === '6011' || RE_CAJERO.test(tx))) return 'cajero';
+    if(RE_BIZUM.test(tx)) return 'bizum';
+    if(kind === 'gasto' && RE_COMISION.test(tx)) return 'comision';
+    if(kind === 'ingreso' && RE_DEVOLUC.test(tx)) return 'devolucion';
+    if(kind === 'ingreso' && RE_NOMINA.test(tx)) return 'nomina';
+    return null;
+  }
+  /* Categoría y de dónde sale: lo que tú corregiste, el tipo, la IA, palabras clave o nada. */
+  function clasificaBanco(raw, kind, tipo){
+    const regla = bancoSync().reglas[claveComercio(raw.description)];
+    if(regla && regla[kind]) return {cat: regla[kind], fuente:'regla'};
+    const fijo = {inversion:'Inversión', hucha: kind === 'gasto' ? 'Inversión' : 'Otro', comision:'Deudas e impuestos',
+                  devolucion:'Devolución o reembolso', nomina:'Sueldo'}[tipo];
+    if(fijo) return {cat: fijo, fuente:'tipo'};
+    if(tipo === 'bizum' && kind === 'ingreso') return {cat:'Bizum o transferencia', fuente:'tipo'};
+    const validas = kind === 'gasto' ? Object.keys(gastoCats()) : Object.keys(CAT_INGRESO);
+    const conocido = kind === 'gasto' && tipo !== 'bizum' ? comercioConocido(raw) : null;
+    if(conocido && validas.includes(conocido.cat)) return {cat: conocido.cat, fuente:'comercio'};
+    if(raw.categoriaIA && validas.includes(raw.categoriaIA)) return {cat: raw.categoriaIA, fuente:'ia'};
+    const porMcc = kind === 'gasto' && MCC[raw.mcc];
+    if(porMcc && validas.includes(porMcc[1])) return {cat: porMcc[1], fuente:'mcc'};
+    const tx = textoBanco(raw);
+    for(const [re, cat] of (kind === 'gasto' ? PALABRAS_GASTO : PALABRAS_INGRESO)){
+      if(re.test(tx) && validas.includes(cat)) return {cat, fuente:'palabras'};
+    }
+    return {cat: kind === 'gasto' ? 'Compras' : 'Otro', fuente:'defecto'};
+  }
+  function categoriaBanco(raw, kind){ return clasificaBanco(raw, kind, tipoBanco(raw, kind)).cat; }
+
+  /* Los bancos solo dan el día. Si el servidor lo vio ese mismo día, esa es la
+     hora; si no, se pone a mediodía de su día. */
+  /* Cuánto suele tardar cada banco en enseñar un movimiento, más la media hora
+     que de media espera el servidor hasta su siguiente vuelta (mira cada hora). */
+  const RETRASO_BANCO_MIN = {revolut:35, paypal:40, traderepublic:60, kutxabank:45};
+  function horaBanco(raw){
+    const dia = new Date(raw.fecha + 'T00:00:00').getTime();
+    if(isNaN(dia)) return {ts: raw.ts, aprox:'dia'};
+    if(raw.visto && raw.visto >= dia && raw.visto < dia + 86400000){
+      const estimada = Math.min(raw.visto, Date.now()) - (RETRASO_BANCO_MIN[raw.banco] || 45) * 60000;
+      return {ts: Math.max(dia + 60000, estimada), aprox:'hora'};
+    }
+    /* Llegó otro día (las compras con tarjeta de Kutxabank tardan): solo se sabe el día. */
+    return {ts: dia + 12 * 3600000, aprox:'dia'};
+  }
+  /* ¿Ya lo apuntaste tú a mano o lo cobró un pago recurrente? Entonces es ese. */
+  function buscaApuntado(t){
+    return state.transactions.find(o=>!o.fromBank && !o.bancoId && !o.transfer && !o.esReembolso &&
+      o.kind === t.kind && o.account === t.account && Math.abs(o.amount - t.amount) < 0.005 &&
+      Math.abs(o.ts - t.ts) <= 4 * 86400000);
+  }
+  /* Dinero sacado del cajero: pasa de la tarjeta a Efectivo. */
+  function creaPataEfectivo(t){
+    const ef = state.wallets.find(w=>w.id === 'efectivo');
+    if(!ef) return false;
+    const pata = {
+      id: 'ebef-' + t.id, ts: t.ts + 1, account: ef.id, kind: 'ingreso', category: 'Transferencia',
+      description: '', note: '', amount: t.amount, remaining: 0, compensated: true,
+      fromBank: true, sintetico: true, bankText: 'cajero', banco: t.banco,
+    };
+    adjustAccount(ef.id, t.amount);
+    state.transactions.push(pata);
+    haceTraspaso(t, pata);
+    return true;
+  }
+  /* Un Bizum de alguien que tienes en Deudores le descuenta lo que te debe. */
+  function deudorDe(raw){
+    const quien = normaliza(raw.contraparte || raw.description);
+    if(!quien) return null;
+    return (state.deudores || []).find(d=>{
+      const pal = normaliza(d.name).split(/\s+/).filter(w=>w.length > 2);
+      return pal.length && pal.every(w=>quien.includes(w));
+    }) || null;
+  }
+
+  function buscaPareja(t){
+    const texto = normaliza(t.bankText);
+    return state.transactions.find(o=>
+      o.fromBank && !o.transfer && o.id !== t.id && o.account !== t.account &&
+      o.kind !== t.kind && o.amount === t.amount &&
+      Math.abs(o.ts - t.ts) <= TRASPASO_VENTANA_MS &&
+      (RE_TRASPASO.test(texto) || RE_TRASPASO.test(normaliza(o.bankText))));
+  }
+  function haceTraspaso(a, b){
+    const sale = a.kind === 'gasto' ? a : b, entra = a.kind === 'gasto' ? b : a;
+    const tfId = 'tfb' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    const nombre = id => (findAccount(id) || {}).name || id;
+    Object.assign(sale,  {category:'Transferencia', transfer:true, tfId, remaining:0, compensated:true, description:'Hacia ' + nombre(entra.account)});
+    Object.assign(entra, {category:'Transferencia', transfer:true, tfId, remaining:0, compensated:true, description:'Desde ' + nombre(sale.account)});
+    /* Ya se sabe qué es: un traspaso entre tus cuentas. No hay nada que revisar. */
+    delete sale.revisar; delete entra.revisar;
+  }
+  /* Pago con PayPal cargado a un banco: el banco "manda" ese dinero a PayPal. */
+  function creaPataPaypal(t){
+    const acc = cuentaDeBanco('paypal', 'PayPal');
+    const pata = {
+      id: 'ebpp-' + t.id, ts: t.ts + 1, account: acc, kind: 'ingreso', category: 'Transferencia',
+      description: '', note: '', amount: t.amount, remaining: 0, compensated: true,
+      fromBank: true, sintetico: true, bankText: 'paypal', banco: 'paypal',
+    };
+    adjustAccount(acc, t.amount);
+    state.transactions.push(pata);
+    haceTraspaso(t, pata);
+  }
+  /* Si PayPal avisa del dinero que le llegó del banco y ya lo habíamos
+     apuntado nosotros, no se cuenta dos veces. */
+  function absorbePaypal(raw, kind, account){
+    if(raw.banco !== 'paypal' || kind !== 'ingreso') return false;
+    const pata = state.transactions.find(o=>o.sintetico && !o.absorbido && o.account === account &&
+      o.amount === raw.amount && Math.abs(o.ts - raw.ts) <= TRASPASO_VENTANA_MS);
+    if(!pata) return false;
+    pata.absorbido = raw.id;
+    return true;
+  }
+
+  /* Lo que la IA del servidor necesita saber: tus categorías y cada corrección
+     que has hecho (como ejemplos). Las instrucciones viven en Cloudflare.
+     Solo se manda cuando algo ha cambiado. */
+  function datosParaIA(){
+    const bs = bancoSync();
+    const ejemplos = [];
+    Object.entries(bs.reglas).forEach(([texto, r])=>{
+      ['gasto','ingreso'].forEach(kind=>{ if(r[kind]) ejemplos.push({texto, kind, cat:r[kind], nombre:r.nombre || ''}); });
+      if(!r.gasto && !r.ingreso && r.nombre) ejemplos.push({texto, kind:'gasto', cat:'', nombre:r.nombre});
+    });
+    return {gasto: Object.keys(gastoCats()), ingreso: Object.keys(CAT_INGRESO),
+            ejemplos: ejemplos.slice(-300)};
+  }
+  let iaFirmaEnviada = '';
+  function enviaCategorias(){
+    if(!claveSync()) return;
+    const cuerpo = JSON.stringify(datosParaIA());
+    if(cuerpo === iaFirmaEnviada) return;
+    iaFirmaEnviada = cuerpo;
+    fetch(`${SYNC_URL}/categorias`, {
+      method:'POST',
+      headers:{'x-api-key': claveSync(), 'content-type':'application/json'},
+      body: cuerpo,
+    }).then(r=>{ if(!r.ok) iaFirmaEnviada = ''; }).catch(()=>{ iaFirmaEnviada = ''; });
+  }
+
+  /* Una vez por sesión: avisa si el permiso de algún banco está a punto de caducar. */
+  async function revisaPermisos(){
+    if(avisoPermisos) return;
+    avisoPermisos = true;
+    try{
+      const r = await fetch(SYNC_URL + '/');
+      if(!r.ok) return;
+      const est = await r.json();
+      const pronto = (est.bancos || []).map(b=>({b: b.banco, d: Math.floor((Date.parse(b.caduca) - Date.now()) / 86400000)}))
+        .filter(x=>!isNaN(x.d) && x.d <= 7).sort((a, b)=>a.d - b.d)[0];
+      if(pronto) setTimeout(()=>showToast(pronto.d < 0
+        ? `El permiso de ${pronto.b} ha caducado: vuelve a conectarlo.`
+        : `El permiso de ${pronto.b} caduca en ${pronto.d} día${pronto.d === 1 ? '' : 's'}: vuelve a conectarlo.`, true), 2500);
+    }catch(e){ avisoPermisos = false; }
+  }
+
+  async function sincronizaBancos(forzar){
+    if(syncEnCurso || !state || !state.onboarded) return;
+    if(!forzar && Date.now() - syncUltimo < SYNC_CADA_MS) return;
+    syncEnCurso = true; syncUltimo = Date.now();
+    try{
+      if(!claveSync()){ pideClaveSync(); return; }
+      const bs = bancoSync();
+      enviaCategorias();
+      revisaPermisos();
+      const desde = bs.ultimoTs ? bs.ultimoTs - 7 * 86400000 : 0;
+      const r = await fetch(`${SYNC_URL}/transactions?desde=${desde}`, {headers:{'x-api-key': claveSync()}});
+      if(r.status === 401){
+        try{ localStorage.removeItem(SYNC_KEY_LS); }catch(e){}
+        pideClaveSync(true);
+        return;
+      }
+      if(!r.ok) return;
+      const data = await r.json();
+      const vistos = new Set(bs.importados);
+      const nuevos = (data.transactions || []).filter(t=>t && t.id && !vistos.has(t.id)).sort((a, b)=>a.ts - b.ts);
+      if(!nuevos.length) return;
+      let n = 0, nRevisar = 0, nYa = 0;
+      for(const raw of nuevos){
+        bs.importados.push(raw.id);
+        bs.ultimoTs = Math.max(bs.ultimoTs || 0, raw.ts);
+        const kind = raw.kind === 'ingreso' ? 'ingreso' : 'gasto';
+        const amount = +Number(raw.amount).toFixed(2);
+        if(!(amount > 0)) continue;
+        const account = cuentaDeBanco(raw.banco, raw.bancoNombre);
+        if(absorbePaypal(raw, kind, account)) continue;
+        const hora = horaBanco(raw), ts = hora.ts;
+        const tipo = tipoBanco(raw, kind);
+        const {cat, fuente} = clasificaBanco(raw, kind, tipo);
+        const extranjera = raw.moneda && raw.moneda !== 'EUR';
+        const notas = [];
+        if(raw.detalle && raw.detalle !== raw.description) notas.push(raw.detalle);
+        if(extranjera) notas.push('Cobrado en ' + raw.moneda + ': revisa el importe en euros');
+        const t = {
+          id: raw.id, ts, account, kind, category: cat,
+          description: nombreBanco(raw),
+          note: notas.join(' · '),
+          amount, remaining: kind === 'gasto' ? amount : 0, compensated: false,
+          fromBank: true, banco: raw.banco, comercio: claveComercio(raw.description),
+          bankText: [raw.description, raw.detalle, raw.codigo].filter(Boolean).join(' '),
+          horaAprox: hora.aprox,
+          textoBanco: [raw.description, raw.detalle].filter(Boolean).join(' · ').slice(0, 200),
+        };
+        if(raw.mcc) t.mcc = raw.mcc;
+        if(tipo) t.tipoBanco = tipo;
+        if(cat === 'Inversión'){
+          Object.assign(t, {remaining: 0, compensated: true,
+            invType: tipo === 'hucha' ? 'liquidez' : 'otro', invLabel: tipo === 'hucha' ? 'Hucha' : 'Inversión'});
+        }
+        if(tipo === 'hucha' && !(bancoSync().reglas[t.comercio] || {}).nombre) t.description = kind === 'ingreso' ? 'Desde la hucha' : 'A la hucha';
+
+        /* Si ya estaba apuntado (a mano o por un pago recurrente), se enlaza y no se suma dos veces. */
+        const ya = buscaApuntado(t);
+        if(ya){ ya.bancoId = raw.id; nYa++; continue; }
+
+        adjustAccount(account, kind === 'ingreso' ? amount : -amount);
+        state.transactions.push(t);
+        n++;
+
+        const pareja = buscaPareja(t);
+        if(pareja) haceTraspaso(t, pareja);
+        else if(tipo === 'cajero' && creaPataEfectivo(t)) { /* traspaso a Efectivo */ }
+        else if(raw.banco !== 'paypal' && kind === 'gasto' && /paypal/.test(normaliza(t.bankText))) creaPataPaypal(t);
+        else {
+          if(tipo === 'nomina' && monthKey(new Date(ts)) === monthKey()){
+            const N = nomCfg('banco');
+            if(N.salaryAsk) N.salaryAsk.lastAskedMonth = monthKey();
+          }
+          if(tipo === 'bizum'){
+            const d = deudorDe(raw);
+            if(d && kind === 'ingreso' && deudorTotal(d) > 0){
+              const pago = Math.min(amount, +deudorTotal(d).toFixed(2));
+              d.movimientos.push({id:'dm' + Date.now().toString(36) + Math.random().toString(36).slice(2,5), ts, amount: -pago, note:'Bizum recibido'});
+              t.deudorId = d.id;
+              t.note = [t.note, 'Descontado de lo que te debe ' + d.name].filter(Boolean).join(' · ');
+            } else if(kind === 'gasto' && fuente !== 'regla'){
+              t.revisar = true;
+              if(d) t.note = [t.note, '¿Se lo has prestado a ' + d.name + '?'].filter(Boolean).join(' · ');
+            }
+          }
+          if(fuente === 'defecto' || extranjera) t.revisar = true;
+        }
+      }
+      const idsNuevos = new Set(nuevos.map(r=>r.id));
+      nRevisar = state.transactions.filter(t=>t.revisar && idsNuevos.has(t.id)).length;
+      if(bs.importados.length > 4000) bs.importados = bs.importados.slice(-4000);
+      await saveState();
+      if(n || nYa){
+        if(!overlay.classList.contains('show')) render(); else pintaAvisos();
+        const partes = [];
+        if(n) partes.push(n === 1 ? '1 movimiento nuevo del banco' : `${n} movimientos nuevos del banco`);
+        if(nRevisar) partes.push(`${nRevisar} por revisar`);
+        if(nYa) partes.push(nYa === 1 ? '1 ya lo tenías apuntado' : `${nYa} ya los tenías apuntados`);
+        showToast(partes.join(' · '));
+      }
+    }catch(e){
+      console.warn('Sync bancos:', e.message);
+    }finally{
+      syncEnCurso = false;
+    }
+  }
 })();
 </script>
 </body>
