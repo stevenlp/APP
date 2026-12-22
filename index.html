@@ -7751,7 +7751,8 @@ html:root:root:root body .toast:not(.show){transform:translate(-50%,calc(100% + 
       </div>`);
     sheetBody.querySelector('#editBack').onclick = closeOverlay;
     sheetBody.querySelector('#editSave').onclick = async ()=>{
-      const cat  = sheetBody.querySelector('#editCat').value.trim();
+      const catEscrita = sheetBody.querySelector('#editCat').value.trim();
+      const cat  = catEscrita === t.category ? catEscrita : categoriaParecida(catEscrita, t.kind);
       const desc = sheetBody.querySelector('#editDesc').value.trim();
       const note = sheetBody.querySelector('#editNote').value.trim();
       const amt  = parseFloat(sheetBody.querySelector('#editAmt').value);
@@ -7784,7 +7785,7 @@ html:root:root:root body .toast:not(.show){transform:translate(-50%,calc(100% + 
       t.amount = +amt.toFixed(2); t.ts = newTs;
       await saveState(); render();
       closeOverlay();
-      showToast('Movimiento actualizado.');
+      showToast(cat === catEscrita ? 'Movimiento actualizado.' : `Guardado en «${cat}».`);
     };
   }
 
@@ -12844,6 +12845,35 @@ html:root:root:root body .toast:not(.show){transform:translate(-50%,calc(100% + 
   }
 
   function normaliza(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  /* Letras de diferencia entre dos palabras (dos letras cambiadas de sitio cuentan como una). */
+  function letrasDistintas(a, b){
+    const d = Array.from({length:a.length + 1}, (_, i)=>[i]);
+    for(let j = 1; j <= b.length; j++) d[0][j] = j;
+    for(let i = 1; i <= a.length; i++) for(let j = 1; j <= b.length; j++){
+      d[i][j] = Math.min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+      if(i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1]) d[i][j] = Math.min(d[i][j], d[i-2][j-2] + 1);
+    }
+    return d[a.length][b.length];
+  }
+  /* La categoría que se quiso escribir, aunque lleve faltas, otras mayúsculas o vaya a medias.
+     Si no se parece claramente a una sola, se respeta lo escrito. */
+  function categoriaParecida(texto, kind){
+    const limpio = x=>normaliza(x).replace(/[^a-z0-9]+/g, ' ').trim();
+    const q = limpio(texto);
+    if(!q) return texto;
+    const propias = Object.keys(kind === 'ingreso' ? CAT_INGRESO : gastoCats());
+    const usadas = state.transactions.filter(t=>t.kind === kind && t.category).map(t=>t.category);
+    const todas = [...new Set(propias.concat(usadas))];
+    const igual = todas.find(c=>c === texto) || todas.find(c=>limpio(c) === q);
+    if(igual) return igual;
+    const unica = l=>l.length === 1 ? l[0] : null;
+    const aMedias = unica(todas.filter(c=>(q.length >= 4 && limpio(c).startsWith(q)) || limpio(c).split(' ').includes(q)));
+    if(aMedias) return aMedias;
+    const margen = q.length < 4 ? 0 : q.length < 6 ? 1 : q.length < 10 ? 2 : 3;
+    const cerca = todas.map(c=>({c, n:letrasDistintas(q, limpio(c))})).filter(x=>x.n <= margen);
+    const min = Math.min(...cerca.map(x=>x.n));
+    return unica(cerca.filter(x=>x.n === min).map(x=>x.c)) || texto;
+  }
   function claveComercio(desc){
     return normaliza(desc).replace(/[^a-z ]+/g, ' ').replace(/\s+/g, ' ').trim()
       .split(' ').filter(w=>w.length > 1).slice(0, 3).join(' ');
